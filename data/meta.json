@@ -1,10 +1,10 @@
 {
- "aktualisiert_utc": "2026-11-29T22:11:24+00:00",
+ "aktualisiert_utc": "2026-12-01T02:40:56+00:00",
  "erster_utc": 1609455600,
- "letzter_utc": 1796076000,
- "letzter_lokal": "2026-11-30T23:00:00+01:00",
- "stunden": 51840,
+ "letzter_utc": 1796162400,
+ "letzter_lokal": "2026-12-01T23:00:00+01:00",
+ "stunden": 51864,
  "luecken": 0,
- "morgen_vorhanden": true,
+ "morgen_vorhanden": false,
  "quelle": "EPEX Spot AT Day-Ahead; bis 27.07.2025 smartENERGY, danach Energy-Charts (Fraunhofer ISE, Bundesnetzagentur | SMARD.de, CC BY 4.0)"
 }
